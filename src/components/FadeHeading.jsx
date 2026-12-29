@@ -7,7 +7,6 @@ function FadeHeading({ defaultText, changedText }) {
   });
 
   const visible = intersectionRatio > 0.5;
-  console.log("intersectionRatio:", intersectionRatio);
 
   return (
     <div
