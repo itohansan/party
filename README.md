@@ -1,12 +1,45 @@
-# React + Vite
+# Party Bün
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A website concept for an events and nightlife brand, built around draggable carousels and full-screen video.
 
-Currently, two official plugins are available:
+**Live demo:** https://party-gules.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<img src="docs/screenshot.png" alt="The open menu, with links to Events, RSVP and About above a 3D carousel of event nights" width="320">
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 3D carousel in the menu that you can drag or swipe
+- Stacked, gallery and peek carousels across the home and about pages
+- Events page with a sliding tab bar
+- RSVP form
+- Layouts for desktop and mobile
+
+## Built with
+
+- React 19 and Vite
+- React Router
+- Tailwind CSS
+- React Spring and use-gesture for the carousels
+
+## Run it locally
+
+You need Node.js.
+
+```bash
+git clone https://github.com/itohansan/party.git
+cd party
+npm install
+npm run dev
+```
+
+Open http://localhost:5173.
+
+## Known issues
+
+- The RSVP form doesn't send anything yet.
+- Events are sample data from 2025.
+- There are no automated tests.
+
+## Credits
+
+Images and videos are for demonstration only and belong to their owners.
